@@ -8,14 +8,14 @@ import eramFeedback from "@/assets/images/eram.png";
 import chahdFeedback from "@/assets/images/chahd.png";
 
 import labdis from "@/assets/images/projects/labdis-1.png";
-import marjooram from "@/assets/images/projects/marjooram-1.png";
+import marjooram from "@/assets/images/projects/marjooram-01.png";
 import coahcoussema from "@/assets/images/projects/coachoussema-1.png";
 import restauApp from "@/assets/images/projects/restauapp-1.png";
 import bahjat from "@/assets/images/projects/bahjat-1.png";
 import fsa from "@/assets/images/projects/fsa-1.png";
 import eramtecno from "@/assets/images/projects/eramtecno-1.png";
 import royal from "@/assets/images/projects/royal-flame-1.png";
-import airtech from "@/assets/images/projects/airtech-1.png";
+import airtech from "@/assets/images/projects/airtech-2.png";
 import coding from "@/assets/images/projects/codingart-1.png";
 
 import adidas from "@/assets/images/designs/Adidas.jpg";

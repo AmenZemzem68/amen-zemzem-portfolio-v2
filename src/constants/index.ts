@@ -10,6 +10,7 @@ import chahdFeedback from "@/assets/images/chahd.png";
 import labdis from "@/assets/images/projects/labdis-1.png";
 import marjooram from "@/assets/images/projects/marjooram-01.png";
 import coahcoussema from "@/assets/images/projects/coachoussema-1.png";
+import bint from "@/assets/images/projects/bint-aleiz-1.png";
 import restauApp from "@/assets/images/projects/restauapp-1.png";
 import bahjat from "@/assets/images/projects/bahjat-1.png";
 import fsa from "@/assets/images/projects/fsa-1.png";
@@ -19,6 +20,7 @@ import airtech from "@/assets/images/projects/airtech-2.png";
 import coding from "@/assets/images/projects/codingart-1.png";
 
 import adidas from "@/assets/images/designs/Adidas.jpg";
+import femalePortrait from "@/assets/images/designs/female-portrait.png";
 import airJordan1 from "@/assets/images/designs/Air Jordan 1.jpg";
 import action from "@/assets/images/designs/action.gif";
 import media from "@/assets/images/designs/media.gif";
@@ -237,6 +239,27 @@ export const feedbacks: Feedback[] = [
 ];
 
 export const mProjects: Project[] = [
+  {
+    name: "Bint Alaiz website",
+    description:
+      "A modern e-commerce website for Bint Alaeiz, an Omani cosmetics brand specializing in beauty, skincare, and cosmetic products. Designed to deliver a seamless shopping experience through an elegant, responsive interface and intuitive product navigation.",
+    tags: [
+      {
+        name: "wordpress",
+        color: "#AC2B61",
+      },
+      {
+        name: "woocommerce",
+        color: "#1D9275",
+      },
+      {
+        name: "php",
+        color: "#43A7EC",
+      },
+    ],
+    image: bint,
+    liveLink: "https://antiquewhite-crane-629327.hostingersite.com/",
+  },
   {
     name: "Marjooram Website",
     description:
@@ -772,8 +795,8 @@ export const mDesigns = [
       "Branding design for me, highlighting creativity in web development and design.",
   },
   {
-    name: "Chahd",
-    type: "Character Designs",
+    name: "Hijab Girl Portrait",
+    type: "Portrait Illustrations",
     image: chahd,
     tags: [
       {
@@ -952,6 +975,29 @@ export const mDesigns = [
       "https://www.behance.net/gallery/214852827/Cute-Car-Flat-Vector-Illustration",
     description:
       "A flat vector illustration of a car, featuring a cute design, enhanced with gentle shadows and highlights.",
+  },
+  {
+    name: "Stylized Female Portrait",
+    type: "Portrait Illustrations",
+    image: femalePortrait,
+    tags: [
+      {
+        name: "portrait",
+        color: "#AC2B61",
+      },
+      {
+        name: "character design",
+        color: "#1D9275",
+      },
+      {
+        name: "vector",
+        color: "#43A7EC",
+      },
+    ],
+    source_code_link:
+      "https://www.behance.net/gallery/259485269/Stylized-Female-Portrait",
+    description:
+      "A stylized vector portrait featuring expressive facial details, bold outlines, elegant glasses, and carefully crafted shadows.",
   },
   {
     name: "Dodge Challenger",
